@@ -51,6 +51,7 @@ tenzi-resources/
 - **When Is an AR Most Likely to Move Networks?** — moves to another licensee per 100 individual ARs a year by time at the network, flat at 3.7 to 4.0 for seven years and lower after, and the five-year share who moved by how they joined (8.9% first registration, 12.1% back after a break, 14.5% from another licensee); 13,587 registrations, March 2004 to September 2026
 - **How Did Today's Top 10 Networks Grow?** — ARs + CARs at today's ten largest networks at every month-end since March 2004, on the calendar and from a common start: half of CBN's growth came in three months and all of Ausure's net growth in seven, while McLardy McShane has never added more than 27 in a month
 - **The Broker Networks, City to Remote** — every Australian business (ABS CABEE, June 2025) and every network AR and CAR (23 September 2026) by ABS remoteness class: agriculture rises from 1% of city businesses to about 38% in remote areas, network ARs per 1,000 businesses fall from 2.2 to 0.8, and networks reach further out than own-licence brokerages (122 CARs against 10 brokerages beyond the inner regional belt); companion to the state-by-state page
+- **How Long Do ARs Stay at Each Network?** — interactive five-year retention curves for ten of the largest networks, names withheld: the share of ARs and CARs still at the network and the share who moved to another licensee, against the all-network average; still there after five years runs from 28% to 53% (November 2026)
 
 ## Hosting
 
