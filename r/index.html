@@ -30,9 +30,11 @@
 // sees the Apps Script iframe wrapper or its Google banner.
 (function () {
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbzO6crfhklS6kIOXOGNIBBSk9ZiIUdM1lESOw6hGkqfE7qxz9MbVz47_ydAitFyFQtW/exec';
-  // Mirrors apps-script.gs ALLOWED_REDIRECT_HOSTS. Anchored regex so a
-  // crafted URL like https://tenzi.ai.evil.com can't masquerade as tenzi.ai.
-  var ALLOWED = /^https:\/\/(([a-z0-9-]+\.)*tenzi\.ai|([a-z0-9-]+\.)*linkedin\.com|([a-z0-9-]+\.)*cal\.com)([\/?#]|$)/i;
+  // Mirrors apps-script.gs ALLOWED_REDIRECT_HOSTS, plus youtube.com for the
+  // newsletter's feature videos (only this page redirects there). Anchored
+  // regex so a crafted URL like https://tenzi.ai.evil.com can't masquerade
+  // as tenzi.ai.
+  var ALLOWED = /^https:\/\/(([a-z0-9-]+\.)*tenzi\.ai|([a-z0-9-]+\.)*linkedin\.com|([a-z0-9-]+\.)*cal\.com|([a-z0-9-]+\.)*youtube\.com)([\/?#]|$)/i;
 
   var p = new URLSearchParams(window.location.search);
   var to = p.get('to') || '';
