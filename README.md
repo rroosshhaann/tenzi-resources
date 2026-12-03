@@ -12,6 +12,7 @@ tenzi-resources/
   about.html                       About Roshan — Insurance News Top 20 profile page + background, linked from the index nav
   compliance/                      GI Licensee & AR Compliance Obligations guide — source lives in ../tenzi-compliance, copied here to publish
   reports/                         Free analytics reports
+  research/                        Industry research: outside studies with Roshan's read
   runbooks/                        Free operational runbooks
   premium-samples/                 Samples of premium paid reports
   r/index.html                     Newsletter click-tracking redirect
@@ -27,6 +28,10 @@ tenzi-resources/
 - **GI Broker Movement Dashboard — Q1 2026** (`gi-broker-movement-dashboard.html`) — 3-month window (Jan → Apr), Individual ARs only
 - **Top 20 GI Broker Networks — Metric Review (October 2026)** (`gi-broker-top20-metrics.html`) — The 20 largest networks ranked three ways (individual ARs, corporate ARs, combined) with tenure, growth and 12-month turnover. Keeps its source dashboard's own design; regenerated from `python-scrapbook`
 - **Profile of the Average GI Broker AR** — State distribution, tenure, AFSL loyalty stats, and record holders
+
+**Industry research** (`research/`) — outside studies with Roshan's read, tiled in the index's Industry research row
+- **How AR Businesses Compare with Self-Licensed Brokers** (`macquarie-ar-benchmarks-2026.html`) — Macquarie Business Banking's 2026 Insurance Industry Benchmarking Study: revenue growth, reliance on commission and margins measured before principals are paid. From the 16 Nov 2026 post
+- **How Many Brokerages Have Built AI In?** (`niba-ai-in-brokerages-2026.html`) — NIBA's Technology to Trust report (Oct 2026) plus two broker conversations about network tech. From the 23 Nov 2026 post
 
 **Runbooks** (`runbooks/`)
 - **New Business / Quotes** — End-to-end broker workflow from enquiry to binding
@@ -86,6 +91,7 @@ Every page loads the shared **`track.js`** (served from `https://tenzi.ai/track.
 - `(cta: PREMIUM_book_call_click)` — clicked premium "Book a call to discuss"
 - `(cta: linkedin_click)` — clicked "Join the conversation" on a free report/runbook
 - `(cta: PREMIUM_linkedin_click)` — clicked "Join the conversation" on a premium sample
+- `(cta: research_source_click)` / `research_article_click` — clicked through to the outside study / a news article about it from an Industry research page
 - `(cta: email_click)` — default action for newsletter click-tracking redirects (recipient in column G; site=`email`)
 - `(cta: email_open)` / `email_report_click` / `email_explore_resources_click` / `email_book_chat_click` / `email_resources_click` / `email_website_click` / `email_linkedin_click` — newsletter-email events (open pixel + the labelled CTAs); recipient in column G, campaign id in column B. Body links that vary per campaign use `email_premium_<sample>_click` and `email_linkedin_<post>_click`, each with an `_image_click` variant for the thumbnail; the canonical per-campaign list lives in the `tenzi-newsletter` README. See CLAUDE.md for the full table
 - `(cta: email_unsubscribe_click)` — newsletter recipient hit `/unsubscribe/` and clicked the confirm button (recipient in column G; campaign in B; optional reason/comment in I/J)

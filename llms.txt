@@ -17,6 +17,13 @@ Key facts:
 - [Top 20 GI Broker Networks — Metric Review (October 2026)](https://resources.tenzi.ai/reports/gi-broker-top20-metrics.html): the 20 largest GI broker networks ranked by individual ARs, corporate ARs and combined, with tenure, growth and 12-month turnover, plus August and September month-end headcounts (October 2026)
 - [GI Broker Whitespace Map](https://resources.tenzi.ai/reports/gi-broker-whitespace-map.html): interactive region map of where Australian business growth is outrunning GI broker coverage (ABS CABEE × ASIC register)
 
+## Industry research
+
+Summaries of outside industry studies: the key figures, credited to each study, Roshan's read for AR businesses, and a link to the source.
+
+- [How AR Businesses Compare with Self-Licensed Brokers](https://resources.tenzi.ai/research/macquarie-ar-benchmarks-2026.html): Macquarie Business Banking's 2026 Insurance Industry Benchmarking Study, read for AR businesses: revenue growth (97% grew in 2023, 53% in 2026), reliance on commission (76% against 65% for self-licensed brokers) and profit margins measured before principals are paid.
+- [How Many Brokerages Have Built AI In?](https://resources.tenzi.ai/research/niba-ai-in-brokerages-2026.html): NIBA's Technology to Trust report (October 2026) says 91% of brokerages have tried AI and 1 in 4 have embedded it; why tools could weigh more when ARs choose a network.
+
 ## Runbooks
 
 - [New Business / Quoting](https://resources.tenzi.ai/runbooks/new-business-quoting-runbook.html)
