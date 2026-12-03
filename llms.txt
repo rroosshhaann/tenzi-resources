@@ -19,9 +19,9 @@ Key facts:
 
 ## Industry research
 
-Summaries of outside industry studies: the key figures, credited to each study, Roshan's read for AR businesses, and a link to the source.
+Summaries of industry studies for general insurance brokers: the key figures, credited to each study, Roshan's read, and a link to the source.
 
-- [How AR Businesses Compare with Self-Licensed Brokers](https://resources.tenzi.ai/research/macquarie-ar-benchmarks-2026.html): Macquarie Business Banking's 2026 Insurance Industry Benchmarking Study, read for AR businesses: revenue growth (97% grew in 2023, 53% in 2026), reliance on commission (76% against 65% for self-licensed brokers) and profit margins measured before principals are paid.
+- [How AR Businesses Compare with Self-Licensed Brokers](https://resources.tenzi.ai/research/macquarie-ar-benchmarks-2026.html): Macquarie Business Banking's 2026 Insurance Industry Benchmarking Study, read for general insurance brokers (AR and self-licensed): revenue growth (97% grew in 2023, 53% in 2026), reliance on commission (76% against 65% for self-licensed brokers) and profit margins measured before principals are paid.
 - [How Many Brokerages Have Built AI In?](https://resources.tenzi.ai/research/niba-ai-in-brokerages-2026.html): NIBA's Technology to Trust report (October 2026) says 91% of brokerages have tried AI and 1 in 4 have embedded it; why tools could weigh more when ARs choose a network.
 
 ## Runbooks

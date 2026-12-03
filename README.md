@@ -12,7 +12,7 @@ tenzi-resources/
   about.html                       About Roshan — Insurance News Top 20 profile page + background, linked from the index nav
   compliance/                      GI Licensee & AR Compliance Obligations guide — source lives in ../tenzi-compliance, copied here to publish
   reports/                         Free analytics reports
-  research/                        Industry research: outside studies with Roshan's read
+  research/                        Industry research: industry studies for GI brokers
   runbooks/                        Free operational runbooks
   premium-samples/                 Samples of premium paid reports
   r/index.html                     Newsletter click-tracking redirect
@@ -29,7 +29,7 @@ tenzi-resources/
 - **Top 20 GI Broker Networks — Metric Review (October 2026)** (`gi-broker-top20-metrics.html`) — The 20 largest networks ranked three ways (individual ARs, corporate ARs, combined) with tenure, growth and 12-month turnover. Keeps its source dashboard's own design; regenerated from `python-scrapbook`
 - **Profile of the Average GI Broker AR** — State distribution, tenure, AFSL loyalty stats, and record holders
 
-**Industry research** (`research/`) — outside studies with Roshan's read, tiled in the index's Industry research row
+**Industry research** (`research/`) — industry studies for general insurance brokers, summarised in Roshan's voice, tiled in the index's Industry research row
 - **How AR Businesses Compare with Self-Licensed Brokers** (`macquarie-ar-benchmarks-2026.html`) — Macquarie Business Banking's 2026 Insurance Industry Benchmarking Study: revenue growth, reliance on commission and margins measured before principals are paid. From the 16 Nov 2026 post
 - **How Many Brokerages Have Built AI In?** (`niba-ai-in-brokerages-2026.html`) — NIBA's Technology to Trust report (Oct 2026) plus two broker conversations about network tech. From the 23 Nov 2026 post
 
